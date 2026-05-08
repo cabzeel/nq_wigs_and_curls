@@ -1,0 +1,37 @@
+/* ── OrderConfirmation.css ── */
+.confirmation-page { min-height: 80vh; padding: 60px 0; display: flex; align-items: center; }
+.confirmation-card {
+  max-width: 620px; margin: 0 auto; text-align: center;
+  background: var(--white); padding: 48px; border: 1px solid var(--border);
+  box-shadow: var(--shadow-lg);
+}
+.confirmation-icon {
+  width: 64px; height: 64px; border-radius: 50%;
+  background: var(--gold); color: var(--obsidian);
+  font-size: 1.8rem; font-weight: 700;
+  display: flex; align-items: center; justify-content: center;
+  margin: 0 auto 20px;
+}
+.confirmation-card h1 {
+  font-family: var(--font-display); font-size: 2.5rem; font-weight: 300; margin-bottom: 10px;
+}
+.confirmation-subtitle { color: var(--text-secondary); margin-bottom: 32px; }
+.confirmation-meta {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 16px;
+  text-align: left; margin-bottom: 28px;
+  padding: 20px; background: var(--ivory-dark); border: 1px solid var(--border);
+}
+.meta-item { display: flex; flex-direction: column; gap: 4px; }
+.meta-item span { font-size: 0.68rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-muted); }
+.meta-item strong { font-size: 0.95rem; }
+.status-paid { color: var(--success); }
+.status-pending { color: var(--gold-dark); }
+.confirmation-items { text-align: left; margin-bottom: 28px; }
+.confirmation-items h3 { font-family: var(--font-display); font-size: 1.2rem; font-weight: 400; margin-bottom: 16px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+.conf-item { display: flex; align-items: center; gap: 16px; padding: 10px 0; border-bottom: 1px solid var(--border); font-size: 0.85rem; }
+.conf-item img { width: 50px; height: 62px; object-fit: cover; }
+.conf-item > div:nth-child(2) { flex: 1; }
+.conf-item > div:last-child { font-weight: 500; }
+.confirmation-track { margin-bottom: 28px; }
+.confirmation-track p { font-size: 0.82rem; color: var(--text-secondary); margin-bottom: 12px; }
+.confirmation-actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }

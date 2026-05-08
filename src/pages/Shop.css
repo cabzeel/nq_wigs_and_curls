@@ -1,0 +1,62 @@
+.shop-hero {
+  background: var(--obsidian); padding: 60px 0 40px; text-align: center;
+}
+.shop-hero__title {
+  font-family: var(--font-display); font-size: clamp(2.5rem, 6vw, 4.5rem);
+  font-weight: 300; color: var(--ivory); letter-spacing: 0.08em;
+}
+.shop-hero__subtitle {
+  color: var(--gold); font-size: 0.75rem; letter-spacing: 0.2em;
+  text-transform: uppercase; margin-top: 8px;
+}
+.shop-layout {
+  display: grid; grid-template-columns: 240px 1fr; gap: 48px;
+  padding-top: 40px; padding-bottom: 80px;
+}
+.shop-sidebar { padding-top: 4px; }
+.shop-search { margin-bottom: 32px; }
+.filter-group { margin-bottom: 28px; }
+.filter-group__title {
+  font-size: 0.65rem; letter-spacing: 0.2em; text-transform: uppercase;
+  color: var(--text-muted); margin-bottom: 12px; border-bottom: 1px solid var(--border);
+  padding-bottom: 8px;
+}
+.filter-list { list-style: none; display: flex; flex-direction: column; gap: 4px; }
+.filter-item {
+  background: none; border: none; text-align: left;
+  padding: 7px 12px; font-size: 0.85rem; cursor: pointer;
+  color: var(--text-secondary); transition: all 0.2s ease;
+  width: 100%; border-radius: var(--radius);
+}
+.filter-item:hover { color: var(--obsidian); background: var(--ivory-dark); }
+.filter-item--active {
+  color: var(--gold-dark); background: rgba(201,168,76,0.1);
+  font-weight: 500;
+}
+.checkbox-label {
+  display: flex; align-items: center; gap: 8px;
+  font-size: 0.85rem; color: var(--text-secondary); cursor: pointer;
+}
+.checkbox-label input[type=checkbox] { accent-color: var(--gold); }
+.shop-products__header {
+  display: flex; align-items: center; justify-content: space-between;
+  margin-bottom: 24px;
+}
+.shop-products__count { font-size: 0.8rem; color: var(--text-muted); }
+.shop-empty {
+  text-align: center; padding: 80px 0; color: var(--text-muted);
+}
+.pagination {
+  display: flex; gap: 8px; justify-content: center; margin-top: 48px;
+}
+.page-btn {
+  width: 36px; height: 36px; background: none;
+  border: 1px solid var(--border); font-size: 0.85rem; cursor: pointer;
+  transition: var(--transition);
+}
+.page-btn:hover { border-color: var(--gold); color: var(--gold); }
+.page-btn--active { background: var(--obsidian); border-color: var(--obsidian); color: var(--ivory); }
+@media (max-width: 900px) {
+  .shop-layout { grid-template-columns: 1fr; }
+  .shop-sidebar { display: none; }
+}

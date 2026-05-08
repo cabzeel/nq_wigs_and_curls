@@ -1,0 +1,48 @@
+.tracking-page { min-height: 80vh; padding: 60px 0 80px; }
+.tracking-hero { text-align: center; margin-bottom: 40px; }
+.tracking-hero h1 { font-family: var(--font-display); font-size: clamp(2rem, 5vw, 3.5rem); font-weight: 300; margin-bottom: 10px; }
+.tracking-hero p { color: var(--text-secondary); }
+.tracking-form { display: flex; gap: 12px; max-width: 500px; margin: 0 auto 32px; }
+.tracking-form .form-control { flex: 1; }
+.tracking-error { text-align: center; color: var(--error); font-size: 0.88rem; margin-bottom: 20px; }
+.tracking-result { max-width: 680px; margin: 0 auto; background: var(--white); border: 1px solid var(--border); padding: 32px; box-shadow: var(--shadow-md); }
+.tracking-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 32px; padding-bottom: 20px; border-bottom: 1px solid var(--border); }
+.tracking-header h2 { font-family: var(--font-display); font-size: 1.6rem; font-weight: 400; }
+.tracking-date { font-size: 0.78rem; color: var(--text-muted); margin-top: 4px; }
+.tracking-total { text-align: right; display: flex; flex-direction: column; gap: 4px; }
+.tracking-total span { font-size: 0.68rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-muted); }
+.tracking-total strong { font-size: 1.1rem; }
+.tracking-progress { display: flex; align-items: flex-start; margin-bottom: 36px; overflow-x: auto; padding-bottom: 8px; }
+.progress-step { display: flex; flex-direction: column; align-items: center; gap: 8px; flex: 1; position: relative; min-width: 80px; }
+.progress-step__dot {
+  width: 32px; height: 32px; border-radius: 50%;
+  background: var(--border); color: var(--text-muted);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 0.75rem; font-weight: 600; z-index: 1;
+  transition: var(--transition);
+}
+.progress-step--done .progress-step__dot { background: var(--gold); color: var(--obsidian); }
+.progress-step--current .progress-step__dot { background: var(--obsidian); color: var(--ivory); box-shadow: 0 0 0 4px rgba(14,13,13,0.1); }
+.progress-step span { font-size: 0.65rem; letter-spacing: 0.1em; text-transform: uppercase; text-align: center; color: var(--text-muted); }
+.progress-step--done span, .progress-step--current span { color: var(--obsidian); }
+.progress-line {
+  position: absolute; top: 16px; left: 50%; width: 100%;
+  height: 2px; background: var(--border); z-index: 0;
+}
+.progress-line--done { background: var(--gold); }
+.tracking-cancelled { text-align: center; padding: 20px; background: var(--ivory-dark); color: var(--error); font-size: 0.9rem; margin-bottom: 28px; }
+.tracking-history { margin-bottom: 28px; }
+.tracking-history h3, .tracking-address h3 {
+  font-family: var(--font-display); font-size: 1.1rem; font-weight: 400;
+  margin-bottom: 16px; padding-bottom: 8px; border-bottom: 1px solid var(--border);
+}
+.history-item { display: flex; gap: 16px; padding: 10px 0; border-bottom: 1px solid var(--ivory-dark); }
+.history-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--gold); margin-top: 5px; flex-shrink: 0; }
+.history-item strong { font-size: 0.88rem; display: block; }
+.history-item p { font-size: 0.82rem; color: var(--text-secondary); margin: 2px 0; }
+.history-item span { font-size: 0.72rem; color: var(--text-muted); }
+.tracking-address p { font-size: 0.88rem; color: var(--text-secondary); line-height: 1.8; }
+@media (max-width: 600px) {
+  .tracking-form { flex-direction: column; }
+  .tracking-result { padding: 20px; }
+}
