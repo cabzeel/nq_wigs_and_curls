@@ -30,7 +30,9 @@ export default function ChatWidget() {
   useEffect(() => {
     const socket = io(API_URL, {
       query: { sessionId, visitorName, isAdmin: 'false' },
-      transports: ['websocket', 'polling'],
+      // Vercel does not support WebSockets — polling only.
+      // If you move to Railway/Render, change this to ['websocket', 'polling']
+      transports: ['polling'],
     });
     socketRef.current = socket;
 
