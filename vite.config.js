@@ -8,7 +8,7 @@ export default defineConfig({
     proxy: {
       // In dev, proxy /api calls to the backend so you don't need CORS headers locally
       '/api': {
-        target: 'https://nq-backend.vercel.app',
+        target: 'https://nq-backend-rho.vercel.app',
         changeOrigin: true,
       },
     },
