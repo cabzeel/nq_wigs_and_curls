@@ -10,7 +10,6 @@ export default function Login() {
   const navigate = useNavigate();
   const location = useLocation();
   const [form, setForm] = useState({ email: '', password: '' });
-
   const from = location.state?.from?.pathname || '/';
 
   const handleSubmit = async (e) => {
@@ -29,35 +28,64 @@ export default function Login() {
       <SEOHead title="Login" noIndex />
       <div className="auth-page">
         <div className="auth-card">
+
+          <span className="auth-logo">nq</span>
+
+          <div className="auth-divider">
+            <div className="auth-divider-line" />
+            <div className="auth-divider-dot" />
+            <div className="auth-divider-line" />
+          </div>
+
           <div className="auth-header">
-            <Link to="/" className="auth-logo">nq</Link>
             <h1>Welcome Back</h1>
             <p>Sign in to your account</p>
           </div>
+
           <form onSubmit={handleSubmit} className="auth-form">
             <div className="form-group">
-              <label>Email</label>
-              <input
-                type="email" className="form-control"
-                value={form.email} onChange={e => setForm(f => ({ ...f, email: e.target.value }))}
-                placeholder="your@email.com" required
-              />
+              <label className="form-label">Email</label>
+              <div className="input-wrap">
+                <i className="ti ti-mail" aria-hidden="true" />
+                <input
+                  type="email"
+                  className="form-control"
+                  value={form.email}
+                  onChange={e => setForm(f => ({ ...f, email: e.target.value }))}
+                  placeholder="your@email.com"
+                  required
+                />
+              </div>
             </div>
+
             <div className="form-group">
-              <label>Password</label>
-              <input
-                type="password" className="form-control"
-                value={form.password} onChange={e => setForm(f => ({ ...f, password: e.target.value }))}
-                placeholder="••••••••" required
-              />
+              <label className="form-label">Password</label>
+              <div className="input-wrap">
+                <i className="ti ti-lock" aria-hidden="true" />
+                <input
+                  type="password"
+                  className="form-control"
+                  value={form.password}
+                  onChange={e => setForm(f => ({ ...f, password: e.target.value }))}
+                  placeholder="••••••••"
+                  required
+                />
+              </div>
             </div>
-            <button type="submit" className="btn btn-gold auth-btn" disabled={loading}>
+
+            <button
+              type="submit"
+              className="auth-btn"
+              disabled={loading}
+            >
               {loading ? 'Signing in...' : 'Sign In'}
             </button>
           </form>
+
           <div className="auth-footer">
             <p>Don't have an account? <Link to="/register">Create one</Link></p>
           </div>
+
         </div>
       </div>
     </>
